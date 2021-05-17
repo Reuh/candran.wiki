@@ -1,0 +1,1 @@
+`luarocks install --lua-version=5.1 candran`
